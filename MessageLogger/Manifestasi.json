@@ -1,0 +1,7 @@
+{
+    "name": "MessageLogger",
+    "description": "Logs deleted and edited messages",
+    "authors": [{ "name": "You" }],
+    "version": "1.0.0",
+    "main": "index.js"
+}
